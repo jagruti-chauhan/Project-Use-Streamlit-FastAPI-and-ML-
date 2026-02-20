@@ -1,0 +1,8 @@
+Student Risk Prediction Web App
+
+User:
+    Enters student details in Streamlit
+    Clicks Predict
+    FastAPI sends data to ML model
+    Returns prediction
+    Streamlit shows result
